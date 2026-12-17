@@ -1,0 +1,14 @@
+{
+ "version": "2026-12-17",
+ "count": 392,
+ "parts": [
+  "data/parts/master-000.json",
+  "data/parts/master-001.json",
+  "data/parts/master-002.json",
+  "data/parts/master-003.json",
+  "data/parts/master-004.json",
+  "data/parts/master-005.json",
+  "data/parts/master-006.json",
+  "data/parts/master-007.json"
+ ]
+}
